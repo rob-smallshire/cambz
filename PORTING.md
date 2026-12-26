@@ -10,12 +10,12 @@ What CambZ learned about Panos, Acorn's C compiler and the Tube in general is in
 with the port of Cambridge Chess (a clone is at `~/Code/acorn-32016-notes`). This
 file keeps only what is CambZ's own, and links to the notes for the rest.
 
-[faults]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/c/compiler-faults.md
-[linking]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/c/compiling-and-linking.md
-[language]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/c/language-and-library.md
+[faults]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/languages/c/compiler-faults.md
+[linking]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/languages/c/compiling-and-linking.md
+[language]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/languages/c/language-and-library.md
 [calling]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/calling-panos-from-c.md
 [commands]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/commands.md
-[files]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/files.md
+[files]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/filing-systems/names.md
 [keyboard]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/keyboard.md
 [screen]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/screen.md
 [speed]: https://github.com/rob-smallshire/acorn-32016-notes/blob/master/panos/speed.md
@@ -217,7 +217,7 @@ from C is in [The screen from C][screen] and [The keyboard from C][keyboard].
   `cambz-disc` makes a game's from its picture in `games/GAME/`, and
   `tools/make-title.py --out` the test disc's.
   On ADFS and NFS a new type such as `-pic` needs nothing, but on DFS it needs a
-  letter of its own, which Panos does not have for `-pic` ([Files][files]); so on
+  letter of its own, which Panos does not have for `-pic` ([File names under Panos][files]); so on
   a game's own floppy the picture is `title-dat`.
 - **Names of saved games** may hold the characters of Panos's names
   (`-`, `$`, `&`, `@`, `_`), as in `adfs::0.$.games.advent1-dat`; ITF took
