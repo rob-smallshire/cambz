@@ -18,7 +18,7 @@
 # (tools/make-discs.sh).
 
 [tool.bumpversion]
-current_version = "2026.4"
+current_version = "2026.5"
 parse = "(?P<year>\\d{4})\\.(?P<n>\\d+)"
 serialize = ["{year}.{n}"]
 search = "{current_version}"
